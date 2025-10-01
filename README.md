@@ -42,3 +42,8 @@ def Ttr(tx, ty, tz, Array_n):</br>
     return AT[:-1,:].T
 
 ## 시연영상 ##
+
+
+https://github.com/user-attachments/assets/bd8f9b94-933c-4c22-8b5a-b48846d4dfad
+
+
